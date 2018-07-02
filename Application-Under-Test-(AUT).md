@@ -1,0 +1,2 @@
+- JIRA cloud: https://katalon.atlassian.net/
+- Account: demo@katalon.com/8eml3nBz19rJ6kP8oCYK
