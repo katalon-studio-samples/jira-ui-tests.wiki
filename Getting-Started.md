@@ -5,10 +5,10 @@ What things you need to install the software and how to install them
 - Permission access to [Jira System](https://katalon.atlassian.net) (provided in the sample code)
 ### Contents
 #### Simple examples
-- Create test case with hard coding test data
+- Create test case with hard-coding test data
 - Create test case with encrypted test data
 - Create test case with test data from GlobalVariable (Profiles)
-- Create test dase with data-driven approach
+- Create test case with the data-driven approach
 - Create test case with test steps calling other test cases
 - Create test case with test steps calling custom keywords
 
@@ -18,7 +18,6 @@ What things you need to install the software and how to install them
 - Test steps are readable with BDD mindset
 
 ### Installing
-A step by step series of examples that tell you have to get a development env running
 - [Check out](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) the code from this .git
 - [Open the project](https://docs.katalon.com//display/KD/Manage+Test+Project) from Katalon Studio
 - Update configuration for integration: [Jira](https://docs.katalon.com//display/KD/JIRA+Integration), [Katalon Analytics](https://docs.katalon.com//display/KD/Katalon+Analytics+%28Beta%29+Integration)
