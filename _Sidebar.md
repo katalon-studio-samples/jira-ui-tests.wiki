@@ -10,6 +10,8 @@
 
 # Test Execution
 
+[[Application Under Test (AUT)]]
+
 [[Execute a simple test case]]
 
 [[Execute an advance test case]]
