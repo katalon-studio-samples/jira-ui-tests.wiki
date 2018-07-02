@@ -1,4 +1,4 @@
-# Welcome to the JIRA UI Tests wiki
+# Welcome to the JIRA UI Tests wiki!
 Table of Contents
 * Introduction
 * Getting started
