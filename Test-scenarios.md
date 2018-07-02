@@ -1,0 +1,32 @@
+### Story: Login feature
+     User story
+         As a Jira user, I would like to be able to log in the Jira system, so that I could manage Jira tickets.
+     
+     Feature: Login 
+         Scenario: Login successfully
+          Given The Login page is loaded successfully
+          When I log in the system with a valid account
+          Then The Dashboard Page is loaded successfully
+
+         Scenario Outline: Login successfully
+          Given The Login page is loaded successfully
+          When I login the system with valid <username> and <password>
+          Then The Dashboard Page is loaded successfully
+         Examples:
+          | username | password  |
+          |	tom      | jira@2018 |
+          |	jerry    | jira@2019 |
+          
+### Story: Create ticket
+     User story
+         As a Jira user, I would like to be able to create a new ticket, so that I could manage my tasks.
+
+     Feature: Create a ticket
+         Scenario Outline: Create ticket successfully
+          Given I log in the system with a valid account
+          When I create a new ticket with below information
+          Then the ticket is created successfully
+         Examples:
+          | project | issueType | priority | summary |
+          |         |           |          |         |
+          |         |           |          |         |
