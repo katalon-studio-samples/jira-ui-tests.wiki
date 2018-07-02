@@ -1,7 +1,7 @@
 # Welcome to the JIRA UI Tests wiki
 Table of Contents
 * Introduction
-* Getting Started
+* Getting started
 * Test scenarios
 * Running the tests
   * Execute a simple test case
